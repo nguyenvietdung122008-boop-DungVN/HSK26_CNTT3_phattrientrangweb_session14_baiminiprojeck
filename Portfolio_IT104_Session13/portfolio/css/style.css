@@ -1,0 +1,533 @@
+/* Bang mau va phong chu duoc uoc luong tu anh ban giao. */
+
+/* Nen tang chung */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: #263b38;
+  background-color: #f7f6f2;
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol {
+  margin-top: 0;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+}
+
+p {
+  margin-bottom: 0.85rem;
+}
+
+a {
+  color: #0f766e;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.container {
+  width: 92%;
+  max-width: 1088px;
+  margin: 0 auto;
+}
+
+.section-title {
+  margin-bottom: 0.45rem;
+  color: #0f766e;
+  font-size: 1.65rem;
+  font-weight: 700;
+}
+
+.section-intro {
+  margin-bottom: 1.35rem;
+  color: #65706d;
+  font-size: 0.95rem;
+}
+
+/* Dau trang */
+.site-header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #d5e1dc;
+}
+
+.header-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 0.7rem 0;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #0f766e;
+  font-family: "Lexend", sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.main-nav {
+  width: 100%;
+}
+
+.main-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.main-nav a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.55rem 0.7rem;
+  border-radius: 0.5rem;
+  background-color: #e4f1ed;
+  color: #0f766e;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Gioi thieu */
+.hero {
+  padding: 2rem 0 2.4rem;
+  background-color: #f7f6f2;
+}
+
+.hero-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.2rem;
+}
+
+.hero-image {
+  width: 7.5rem;
+  height: 7.5rem;
+  border-radius: 1rem;
+}
+
+.hero-text {
+  width: 100%;
+}
+
+.hero-greeting {
+  margin-bottom: 0.15rem;
+  color: #0f766e;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.hero-text h1 {
+  margin-bottom: 0.35rem;
+  color: #0f766e;
+  font-family: "Lexend", sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.hero-role {
+  margin-bottom: 0.8rem;
+  color: #263b38;
+  font-weight: 700;
+}
+
+.hero-description {
+  margin-bottom: 1rem;
+  color: #65706d;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.button-primary,
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.65rem 1rem;
+  border: 1px solid #0f766e;
+  border-radius: 0.45rem;
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+}
+
+.button-primary {
+  background-color: #0f766e;
+  color: #ffffff;
+}
+
+.button-secondary {
+  background-color: #ffffff;
+  color: #0f766e;
+}
+
+/* Ky nang */
+.skills {
+  padding: 2.2rem 0 2.5rem;
+  background-color: #e4f1ed;
+}
+
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skill-item {
+  display: flex;
+  flex-direction: column;
+  flex-basis: 48%;
+  flex-grow: 1;
+  gap: 0.35rem;
+  padding: 0.85rem;
+  border: 1px solid #d5e1dc;
+  border-radius: 0.65rem;
+  background-color: #ffffff;
+}
+
+.skill-name {
+  margin-bottom: 0;
+  color: #0f766e;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.skill-note {
+  margin-bottom: 0;
+  color: #65706d;
+  font-size: 0.88rem;
+}
+
+/* Du an */
+.projects {
+  padding: 2.4rem 0 2.8rem;
+  background-color: #f7f6f2;
+}
+
+.project-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  flex-basis: 100%;
+  flex-grow: 1;
+  min-width: 0;
+  padding: 0.65rem;
+  border: 1px solid #d5e1dc;
+  border-radius: 0.75rem;
+  background-color: #ffffff;
+}
+
+.project-image {
+  width: 100%;
+  margin-bottom: 0.7rem;
+  border-radius: 0.45rem;
+}
+
+.project-name {
+  margin-bottom: 0.35rem;
+  color: #0f766e;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.project-desc {
+  margin-bottom: 0.65rem;
+  color: #65706d;
+  font-size: 0.88rem;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.7rem;
+  padding: 0;
+  list-style: none;
+}
+
+.project-tags li {
+  padding: 0.2rem 0.55rem;
+  border-radius: 1rem;
+  background-color: #f8ead8;
+  color: #80552f;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.project-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  margin-top: auto;
+  padding: 0.55rem 0.8rem;
+  border-radius: 0.45rem;
+  background-color: #e4f1ed;
+  color: #0f766e;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* Hanh trinh hoc */
+.journey {
+  padding: 2.3rem 0;
+  background-color: #f7f6f2;
+}
+
+.journey-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.journey-item {
+  flex-basis: 100%;
+  flex-grow: 1;
+  padding: 1rem;
+  border-left: 4px solid #0f766e;
+  border-radius: 0.35rem;
+  background-color: #ffffff;
+}
+
+.journey-period {
+  margin-bottom: 0.25rem;
+  color: #80552f;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.journey-title {
+  margin-bottom: 0.35rem;
+  color: #0f766e;
+  font-size: 1rem;
+}
+
+.journey-desc {
+  margin-bottom: 0;
+  color: #65706d;
+  font-size: 0.88rem;
+}
+
+/* Lien he va bieu mau */
+.contact {
+  padding: 2.4rem 0 2.8rem;
+  background-color: #ffffff;
+}
+
+.contact-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 1.3rem;
+}
+
+.contact-info p {
+  color: #65706d;
+}
+
+.contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  margin-bottom: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.contact-list a {
+  color: #0f766e;
+  font-weight: 700;
+}
+
+.contact-form {
+  padding: 1rem;
+  border: 1px solid #d5e1dc;
+  border-radius: 0.75rem;
+  background-color: #f7f6f2;
+}
+
+.form-hint {
+  margin-bottom: 0.85rem;
+  color: #65706d;
+  font-size: 0.85rem;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-bottom: 0.85rem;
+}
+
+.form-field label {
+  color: #263b38;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.form-field input,
+.form-field textarea {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid #aebbb6;
+  border-radius: 0.4rem;
+  background-color: #ffffff;
+  color: #263b38;
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-size: 0.9rem;
+}
+
+.form-field textarea {
+  min-height: 8rem;
+}
+
+.contact-form .button-primary {
+  cursor: pointer;
+}
+
+/* Chan trang */
+.site-footer {
+  padding: 1.2rem 0;
+  background-color: #1d302d;
+  color: #ffffff;
+}
+
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.55rem;
+}
+
+.copyright {
+  margin-bottom: 0;
+  color: #e4f1ed;
+  font-size: 0.78rem;
+}
+
+.footer-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #f0b47d;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+/* May tinh bang: mo rong bo cuc tu 768 px */
+@media (min-width: 768px) {
+  .header-inner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .main-nav {
+    width: auto;
+  }
+
+  .hero-inner {
+    flex-direction: row;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .hero-image {
+    width: 13.5rem;
+    height: 13.5rem;
+  }
+
+  .hero-text {
+    flex: 1;
+  }
+
+  .skill-item {
+    flex-basis: 31%;
+  }
+
+  .project-card {
+    flex-basis: 48%;
+  }
+
+  .footer-inner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+/* May tinh: mo rong bo cuc tu 1024 px */
+@media (min-width: 1024px) {
+  .skill-item {
+    flex-basis: 15%;
+  }
+
+  .project-card {
+    flex-basis: 23%;
+  }
+
+  .journey-item {
+    flex-basis: 30%;
+  }
+
+  .contact-layout {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+
+  .contact-info {
+    flex: 1 1 32%;
+  }
+
+  .contact-form {
+    flex: 2 1 64%;
+  }
+}

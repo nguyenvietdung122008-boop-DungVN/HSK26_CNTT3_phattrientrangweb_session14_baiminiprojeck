@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480" role="img" aria-labelledby="title desc">
+  <title id="title">Hình đại diện minh họa</title>
+  <desc id="desc">Hình minh họa một nhân vật trước nền xanh bạc hà.</desc>
+  <rect width="480" height="480" rx="42" fill="#e4f1ed"/>
+  <circle cx="240" cy="220" r="170" fill="#c8e7df"/>
+  <circle cx="345" cy="92" r="19" fill="#e9a15d"/>
+  <circle cx="379" cy="72" r="13" fill="#f0b47d"/>
+  <path d="M132 228c0-77 45-126 108-126s108 49 108 126v67H132z" fill="#263b38"/>
+  <path d="M158 215c0-58 34-96 82-96s82 38 82 96v69H158z" fill="#f3c6a3"/>
+  <path d="M158 211c9-69 44-105 82-105 53 0 83 42 83 103v20h-26v-42c-20 15-54 23-139 22z" fill="#263b38"/>
+  <circle cx="211" cy="218" r="8" fill="#263b38"/>
+  <circle cx="270" cy="218" r="8" fill="#263b38"/>
+  <path d="M218 254c14 13 31 13 45 0" fill="none" stroke="#b86b3d" stroke-width="7" stroke-linecap="round"/>
+  <path d="M205 284h70v44h-70z" fill="#f3c6a3"/>
+  <path d="M104 480c8-106 59-164 136-164s128 58 136 164" fill="#0f766e"/>
+  <path d="M207 322l33 45 33-45" fill="#ffffff"/>
+</svg>

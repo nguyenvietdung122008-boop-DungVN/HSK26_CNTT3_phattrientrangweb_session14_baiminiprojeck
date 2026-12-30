@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio cá nhân giới thiệu kỹ năng, các bài thực hành thiết kế web và thông tin liên hệ.">
+  <title>Dũng Nguyễn - Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lexend:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#gioi-thieu">Dũng Nguyễn</a>
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <ul>
+          <li><a href="#ky-nang">Kỹ năng</a></li>
+          <li><a href="#du-an">Dự án</a></li>
+          <li><a href="#hanh-trinh">Hành trình</a></li>
+          <li><a href="#lien-he">Liên hệ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="gioi-thieu">
+      <div class="container hero-inner">
+        <img class="hero-image" src="images/anh-dai-dien.svg" alt="Hình đại diện minh họa của Dũng Nguyễn" width="480" height="480">
+        <div class="hero-text">
+          <p class="hero-greeting">Xin chào, mình là</p>
+          <h1>Dũng Nguyễn</h1>
+          <p class="hero-role">Sinh viên đang học thiết kế giao diện web</p>
+          <p class="hero-description">Mình yêu thích biến ý tưởng thành những trang web rõ ràng, dễ sử dụng và hoạt động tốt trên nhiều kích thước màn hình. Portfolio này tổng hợp một số bài thực hành HTML và CSS trong quá trình học IT-104.</p>
+          <div class="hero-actions">
+            <a class="button-primary" href="#du-an">Xem dự án</a>
+            <a class="button-secondary" href="#lien-he">Liên hệ với mình</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills" id="ky-nang">
+      <div class="container">
+        <h2 class="section-title">Kỹ năng</h2>
+        <p class="section-intro">Những kiến thức mình đang rèn luyện qua các bài thực hành.</p>
+        <ul class="skill-list">
+          <li class="skill-item">
+            <h3 class="skill-name">HTML ngữ nghĩa</h3>
+            <p class="skill-note">Dùng đúng cấu trúc và thẻ phù hợp.</p>
+          </li>
+          <li class="skill-item">
+            <h3 class="skill-name">CSS thuần</h3>
+            <p class="skill-note">Màu sắc, chữ và mô hình hộp.</p>
+          </li>
+          <li class="skill-item">
+            <h3 class="skill-name">Flexbox</h3>
+            <p class="skill-note">Sắp xếp hàng, cột và khoảng cách.</p>
+          </li>
+          <li class="skill-item">
+            <h3 class="skill-name">Responsive</h3>
+            <p class="skill-note">Thiết kế mobile-first, co giãn theo màn hình.</p>
+          </li>
+          <li class="skill-item">
+            <h3 class="skill-name">Biểu mẫu HTML</h3>
+            <p class="skill-note">Nhãn, kiểu dữ liệu và xác thực cơ bản.</p>
+          </li>
+          <li class="skill-item">
+            <h3 class="skill-name">Kiểm tra giao diện</h3>
+            <p class="skill-note">Dùng DevTools và trình kiểm W3C.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="projects" id="du-an">
+      <div class="container">
+        <h2 class="section-title">Dự án nổi bật</h2>
+        <p class="section-intro">Một số trang thực hành giao diện được xây dựng bằng HTML và CSS thuần.</p>
+        <div class="project-list">
+          <article class="project-card">
+            <img class="project-image" src="images/du-an-den-dom-dom.svg" alt="Minh họa giao diện thẻ sản phẩm Đèn Đom Đóm" width="480" height="300">
+            <h3 class="project-name">Đèn Đom Đóm</h3>
+            <p class="project-desc">Trang giới thiệu sản phẩm với các thẻ nội dung, hình ảnh và thông tin được sắp xếp bằng Flexbox.</p>
+            <ul class="project-tags">
+              <li>HTML</li>
+              <li>Flexbox</li>
+            </ul>
+            <a class="project-link" href="#lien-he">Xem dự án</a>
+          </article>
+
+          <article class="project-card">
+            <img class="project-image" src="images/du-an-nang-mai.svg" alt="Minh họa trang nhãn hoa của Vườn ươm Nắng Mai" width="480" height="300">
+            <h3 class="project-name">Vườn ươm Nắng Mai</h3>
+            <p class="project-desc">Trang giới thiệu các loại hoa, sử dụng những nhãn nội dung gọn gàng và bố cục không cuộn ngang.</p>
+            <ul class="project-tags">
+              <li>Flexbox</li>
+              <li>Responsive</li>
+            </ul>
+            <a class="project-link" href="#lien-he">Xem dự án</a>
+          </article>
+
+          <article class="project-card">
+            <img class="project-image" src="images/du-an-cau-go.svg" alt="Minh họa trang thông tin làng nghề Cầu Gỗ" width="480" height="300">
+            <h3 class="project-name">Làng nghề Cầu Gỗ</h3>
+            <p class="project-desc">Trang thông tin điểm tham quan với các nhãn ngày mở cửa và khu trưng bày được trình bày dễ đọc.</p>
+            <ul class="project-tags">
+              <li>HTML</li>
+              <li>CSS</li>
+            </ul>
+            <a class="project-link" href="#lien-he">Xem dự án</a>
+          </article>
+
+          <article class="project-card">
+            <img class="project-image" src="images/du-an-goc-phim-chuot.svg" alt="Minh họa trang cửa hàng phụ kiện máy tính Góc Phím Chuột" width="480" height="300">
+            <h3 class="project-name">Góc Phím Chuột</h3>
+            <p class="project-desc">Phần đầu trang cửa hàng phụ kiện máy tính, ưu tiên điện thoại trước và điều chỉnh bố cục ở màn hình rộng.</p>
+            <ul class="project-tags">
+              <li>Mobile-first</li>
+              <li>Media Query</li>
+            </ul>
+            <a class="project-link" href="#lien-he">Xem dự án</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="journey" id="hanh-trinh">
+      <div class="container">
+        <h2 class="section-title">Hành trình học</h2>
+        <p class="section-intro">Một vài cột mốc mình đặt ra trong quá trình học thiết kế web.</p>
+        <ol class="journey-list">
+          <li class="journey-item">
+            <p class="journey-period">Học kỳ 1</p>
+            <h3 class="journey-title">Nền tảng giao diện</h3>
+            <p class="journey-desc">Làm quen HTML ngữ nghĩa, CSS, màu sắc, kiểu chữ và mô hình hộp.</p>
+          </li>
+          <li class="journey-item">
+            <p class="journey-period">Học kỳ 1</p>
+            <h3 class="journey-title">Bố cục và Responsive</h3>
+            <p class="journey-desc">Thực hành Flexbox, media query và thiết kế mobile-first.</p>
+          </li>
+          <li class="journey-item">
+            <p class="journey-period">Mục tiêu tiếp theo</p>
+            <h3 class="journey-title">Hoàn thiện dự án cá nhân</h3>
+            <p class="journey-desc">Tạo thêm sản phẩm thực tế, kiểm tra chất lượng và cải thiện trải nghiệm người dùng.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="contact" id="lien-he">
+      <div class="container">
+        <h2 class="section-title">Liên hệ</h2>
+        <div class="contact-layout">
+          <div class="contact-info">
+            <p>Mình đang tìm cơ hội tham gia nhóm làm đồ án và thực tập để học hỏi thêm. Để lại lời nhắn, mình sẽ phản hồi trong thời gian sớm nhất.</p>
+            <ul class="contact-list">
+              <li>Thư điện tử: <a href="mailto:dung.nguyen@example.com">dung.nguyen@example.com</a></li>
+              <li>Mã nguồn: <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            </ul>
+          </div>
+
+          <form class="contact-form" action="/lien-he" method="post">
+            <p class="form-hint">Các ô có ghi “bắt buộc” cần được điền trước khi gửi.</p>
+            <div class="form-field">
+              <label for="ho-ten">Họ tên (bắt buộc)</label>
+              <input type="text" id="ho-ten" name="ho_ten" required minlength="2" maxlength="60" autocomplete="name">
+            </div>
+            <div class="form-field">
+              <label for="email">Thư điện tử (bắt buộc)</label>
+              <input type="email" id="email" name="email" required maxlength="100" placeholder="ten@example.com" autocomplete="email">
+            </div>
+            <div class="form-field">
+              <label for="so-dien-thoai">Số điện thoại</label>
+              <input type="tel" id="so-dien-thoai" name="so_dien_thoai" pattern="0[0-9]{9}" title="Nhập đúng 10 chữ số, bắt đầu bằng số 0." placeholder="0912345678" autocomplete="tel">
+            </div>
+            <div class="form-field">
+              <label for="loi-nhan">Lời nhắn (bắt buộc)</label>
+              <textarea id="loi-nhan" name="loi_nhan" required minlength="10" maxlength="500" rows="5"></textarea>
+            </div>
+            <button class="button-primary" type="submit">Gửi lời nhắn</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="copyright">Bản quyền 2026 Dũng Nguyễn. Hình minh họa dự án là hình dựng để trình bày bố cục.</p>
+      <a class="footer-link" href="#gioi-thieu">Lên đầu trang</a>
+    </div>
+  </footer>
+</body>
+</html>

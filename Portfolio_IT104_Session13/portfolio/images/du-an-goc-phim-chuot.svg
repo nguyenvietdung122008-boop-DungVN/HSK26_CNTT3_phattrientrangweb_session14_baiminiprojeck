@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300" role="img" aria-labelledby="title desc">
+  <title id="title">Minh họa giao diện Góc Phím Chuột</title>
+  <desc id="desc">Bản xem trước trang cửa hàng phụ kiện với thanh đầu trang tím và lưới sản phẩm.</desc>
+  <rect width="480" height="300" rx="18" fill="#f7f4ff"/>
+  <rect x="12" y="12" width="456" height="46" rx="10" fill="#60448b"/>
+  <rect x="28" y="27" width="88" height="15" rx="7" fill="#72c4b2"/>
+  <rect x="335" y="27" width="32" height="15" rx="7" fill="#ffffff"/>
+  <rect x="376" y="27" width="32" height="15" rx="7" fill="#ffffff"/>
+  <rect x="417" y="27" width="32" height="15" rx="7" fill="#ffffff"/>
+  <rect x="30" y="78" width="250" height="20" rx="8" fill="#60448b"/>
+  <rect x="30" y="108" width="180" height="10" rx="5" fill="#d7cbed"/>
+  <g fill="#ffffff" stroke="#d9d0ec" stroke-width="2">
+    <rect x="30" y="143" width="96" height="58" rx="8"/>
+    <rect x="142" y="143" width="96" height="58" rx="8"/>
+    <rect x="254" y="143" width="96" height="58" rx="8"/>
+    <rect x="366" y="143" width="84" height="58" rx="8"/>
+    <rect x="30" y="218" width="96" height="58" rx="8"/>
+    <rect x="142" y="218" width="96" height="58" rx="8"/>
+    <rect x="254" y="218" width="96" height="58" rx="8"/>
+    <rect x="366" y="218" width="84" height="58" rx="8"/>
+  </g>
+  <g fill="#72c4b2">
+    <rect x="30" y="143" width="42" height="22" rx="6"/>
+    <rect x="254" y="143" width="42" height="22" rx="6"/>
+    <rect x="142" y="218" width="42" height="22" rx="6"/>
+  </g>
+  <g fill="#e8e0f3">
+    <rect x="82" y="153" width="32" height="8" rx="4"/>
+    <rect x="194" y="153" width="32" height="8" rx="4"/>
+    <rect x="306" y="153" width="32" height="8" rx="4"/>
+    <rect x="382" y="153" width="52" height="8" rx="4"/>
+    <rect x="42" y="238" width="70" height="8" rx="4"/>
+    <rect x="194" y="228" width="32" height="8" rx="4"/>
+    <rect x="278" y="238" width="58" height="8" rx="4"/>
+    <rect x="382" y="238" width="52" height="8" rx="4"/>
+  </g>
+</svg>
